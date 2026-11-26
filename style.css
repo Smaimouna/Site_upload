@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; }
+main { max-width: 480px; margin: 60px auto; padding: 24px; background: #fff; border-radius: 8px; }
+form { display: flex; flex-direction: column; gap: 12px; }
+button { padding: 10px; background: #2d6cdf; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+button:hover { background: #1f55b8; }
+.ok { color: #1a7f37; }
+.erreurs { color: #b3261e; }
